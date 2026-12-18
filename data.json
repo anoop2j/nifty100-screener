@@ -1,45 +1,25 @@
 {
-  "updated": "2026-12-17 08:55:42",
+  "updated": "2026-12-18 08:06:51",
   "stocks": [
     {
-      "Stock Code": "SUNPHARMA",
-      "Yesterday Close": 2084.3,
-      "20 Day High": 2084.3,
-      "20 Day High Away %": 0.0,
-      "Target Met Yes": 4,
-      "Target Met No": 0,
-      "Pending": 0,
-      "Strike Rate": 100.0
-    },
-    {
-      "Stock Code": "INDIGO",
-      "Yesterday Close": 5800.0,
-      "20 Day High": 5822.0,
-      "20 Day High Away %": 0.38,
-      "Target Met Yes": 2,
+      "Stock Code": "ETERNAL",
+      "Yesterday Close": 412.35,
+      "20 Day High": 413.95,
+      "20 Day High Away %": 0.39,
+      "Target Met Yes": 3,
       "Target Met No": 4,
       "Pending": 0,
-      "Strike Rate": 33.33
+      "Strike Rate": 42.86
     },
     {
-      "Stock Code": "CIPLA",
-      "Yesterday Close": 1523.0,
-      "20 Day High": 1531.7,
-      "20 Day High Away %": 0.57,
-      "Target Met Yes": 2,
-      "Target Met No": 3,
+      "Stock Code": "MAXHEALTH",
+      "Yesterday Close": 1127.0,
+      "20 Day High": 1133.0,
+      "20 Day High Away %": 0.53,
+      "Target Met Yes": 3,
+      "Target Met No": 2,
       "Pending": 0,
-      "Strike Rate": 40.0
-    },
-    {
-      "Stock Code": "HDFCLIFE",
-      "Yesterday Close": 612.65,
-      "20 Day High": 616.7,
-      "20 Day High Away %": 0.66,
-      "Target Met Yes": 1,
-      "Target Met No": 4,
-      "Pending": 0,
-      "Strike Rate": 20.0
+      "Strike Rate": 60.0
     },
     {
       "Stock Code": "APOLLOHOSP",
@@ -52,20 +32,30 @@
       "Strike Rate": 60.0
     },
     {
+      "Stock Code": "SUNPHARMA",
+      "Yesterday Close": 2075.0,
+      "20 Day High": 2095.2,
+      "20 Day High Away %": 0.96,
+      "Target Met Yes": 4,
+      "Target Met No": 0,
+      "Pending": 0,
+      "Strike Rate": 100.0
+    },
+    {
       "Stock Code": "HDFCBANK",
-      "Yesterday Close": 879.0,
+      "Yesterday Close": 877.5,
       "20 Day High": 886.3,
-      "20 Day High Away %": 0.82,
+      "20 Day High Away %": 0.99,
       "Target Met Yes": 2,
       "Target Met No": 1,
       "Pending": 0,
       "Strike Rate": 66.67
     },
     {
-      "Stock Code": "PIDILITIND",
-      "Yesterday Close": 1636.0,
-      "20 Day High": 1653.0,
-      "20 Day High Away %": 1.03,
+      "Stock Code": "CIPLA",
+      "Yesterday Close": 1520.5,
+      "20 Day High": 1535.8,
+      "20 Day High Away %": 1.0,
       "Target Met Yes": 2,
       "Target Met No": 3,
       "Pending": 0,
@@ -80,16 +70,6 @@
       "Target Met No": 4,
       "Pending": 0,
       "Strike Rate": 33.33
-    },
-    {
-      "Stock Code": "AXISBANK",
-      "Yesterday Close": 1462.3,
-      "20 Day High": 1481.0,
-      "20 Day High Away %": 1.26,
-      "Target Met Yes": 3,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 60.0
     },
     {
       "Stock Code": "TORNTPHARM",
@@ -112,34 +92,34 @@
       "Strike Rate": 75.0
     },
     {
-      "Stock Code": "BEL",
-      "Yesterday Close": 423.2,
-      "20 Day High": 429.6,
-      "20 Day High Away %": 1.49,
+      "Stock Code": "PIDILITIND",
+      "Yesterday Close": 1628.1,
+      "20 Day High": 1653.0,
+      "20 Day High Away %": 1.51,
       "Target Met Yes": 2,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 40.0
     },
     {
-      "Stock Code": "BOSCHLTD",
-      "Yesterday Close": 58000.0,
-      "20 Day High": 58900.0,
-      "20 Day High Away %": 1.53,
-      "Target Met Yes": 5,
-      "Target Met No": 0,
+      "Stock Code": "ICICIBANK",
+      "Yesterday Close": 1659.5,
+      "20 Day High": 1685.1,
+      "20 Day High Away %": 1.52,
+      "Target Met Yes": 2,
+      "Target Met No": 3,
       "Pending": 0,
-      "Strike Rate": 100.0
+      "Strike Rate": 40.0
     },
     {
-      "Stock Code": "BAJAJ-AUTO",
-      "Yesterday Close": 10763.0,
-      "20 Day High": 10931.0,
+      "Stock Code": "BEL",
+      "Yesterday Close": 423.0,
+      "20 Day High": 429.6,
       "20 Day High Away %": 1.54,
-      "Target Met Yes": 3,
-      "Target Met No": 1,
+      "Target Met Yes": 2,
+      "Target Met No": 3,
       "Pending": 0,
-      "Strike Rate": 75.0
+      "Strike Rate": 40.0
     },
     {
       "Stock Code": "LT",
@@ -152,44 +132,44 @@
       "Strike Rate": 60.0
     },
     {
-      "Stock Code": "SIEMENS",
-      "Yesterday Close": 3765.0,
-      "20 Day High": 3824.9,
-      "20 Day High Away %": 1.57,
-      "Target Met Yes": 3,
-      "Target Met No": 1,
-      "Pending": 3,
-      "Strike Rate": 75.0
+      "Stock Code": "BOSCHLTD",
+      "Yesterday Close": 57950.0,
+      "20 Day High": 58900.0,
+      "20 Day High Away %": 1.61,
+      "Target Met Yes": 5,
+      "Target Met No": 0,
+      "Pending": 0,
+      "Strike Rate": 100.0
     },
     {
       "Stock Code": "ZYDUSLIFE",
-      "Yesterday Close": 1253.2,
-      "20 Day High": 1274.3,
-      "20 Day High Away %": 1.66,
-      "Target Met Yes": 1,
+      "Yesterday Close": 1333.5,
+      "20 Day High": 1357.1,
+      "20 Day High Away %": 1.74,
+      "Target Met Yes": 2,
       "Target Met No": 5,
-      "Pending": 4,
-      "Strike Rate": 16.67
+      "Pending": 0,
+      "Strike Rate": 28.57
     },
     {
-      "Stock Code": "ETERNAL",
-      "Yesterday Close": 406.95,
-      "20 Day High": 413.95,
-      "20 Day High Away %": 1.69,
-      "Target Met Yes": 3,
+      "Stock Code": "INDIGO",
+      "Yesterday Close": 5710.0,
+      "20 Day High": 5822.0,
+      "20 Day High Away %": 1.92,
+      "Target Met Yes": 2,
       "Target Met No": 4,
       "Pending": 0,
-      "Strike Rate": 42.86
+      "Strike Rate": 33.33
     },
     {
-      "Stock Code": "MAXHEALTH",
-      "Yesterday Close": 1106.5,
-      "20 Day High": 1129.5,
-      "20 Day High Away %": 2.04,
-      "Target Met Yes": 3,
-      "Target Met No": 2,
+      "Stock Code": "HDFCLIFE",
+      "Yesterday Close": 604.0,
+      "20 Day High": 616.7,
+      "20 Day High Away %": 2.06,
+      "Target Met Yes": 1,
+      "Target Met No": 4,
       "Pending": 0,
-      "Strike Rate": 60.0
+      "Strike Rate": 20.0
     },
     {
       "Stock Code": "M&M",
@@ -202,16 +182,6 @@
       "Strike Rate": 40.0
     },
     {
-      "Stock Code": "ABB",
-      "Yesterday Close": 7448.0,
-      "20 Day High": 7625.0,
-      "20 Day High Away %": 2.32,
-      "Target Met Yes": 3,
-      "Target Met No": 1,
-      "Pending": 0,
-      "Strike Rate": 75.0
-    },
-    {
       "Stock Code": "DLF",
       "Yesterday Close": 797.0,
       "20 Day High": 816.0,
@@ -222,24 +192,34 @@
       "Strike Rate": 75.0
     },
     {
-      "Stock Code": "HDFCAMC",
-      "Yesterday Close": 2716.0,
-      "20 Day High": 2785.4,
-      "20 Day High Away %": 2.49,
+      "Stock Code": "DIVISLAB",
+      "Yesterday Close": 12734.0,
+      "20 Day High": 13039.0,
+      "20 Day High Away %": 2.34,
       "Target Met Yes": 3,
-      "Target Met No": 4,
+      "Target Met No": 2,
       "Pending": 0,
-      "Strike Rate": 42.86
+      "Strike Rate": 60.0
     },
     {
-      "Stock Code": "CUMMINSIND",
-      "Yesterday Close": 4313.0,
-      "20 Day High": 4430.5,
-      "20 Day High Away %": 2.65,
+      "Stock Code": "CGPOWER",
+      "Yesterday Close": 814.0,
+      "20 Day High": 834.4,
+      "20 Day High Away %": 2.44,
       "Target Met Yes": 2,
       "Target Met No": 1,
       "Pending": 0,
       "Strike Rate": 66.67
+    },
+    {
+      "Stock Code": "COALINDIA",
+      "Yesterday Close": 387.3,
+      "20 Day High": 397.3,
+      "20 Day High Away %": 2.52,
+      "Target Met Yes": 2,
+      "Target Met No": 3,
+      "Pending": 0,
+      "Strike Rate": 40.0
     },
     {
       "Stock Code": "ASIANPAINT",
@@ -252,6 +232,16 @@
       "Strike Rate": 50.0
     },
     {
+      "Stock Code": "ITC",
+      "Yesterday Close": 304.4,
+      "20 Day High": 313.05,
+      "20 Day High Away %": 2.76,
+      "Target Met Yes": 1,
+      "Target Met No": 4,
+      "Pending": 0,
+      "Strike Rate": 20.0
+    },
+    {
       "Stock Code": "TATACONSUM",
       "Yesterday Close": 1152.9,
       "20 Day High": 1185.8,
@@ -262,24 +252,34 @@
       "Strike Rate": 66.67
     },
     {
-      "Stock Code": "GRASIM",
-      "Yesterday Close": 3144.7,
-      "20 Day High": 3239.0,
-      "20 Day High Away %": 2.91,
+      "Stock Code": "CUMMINSIND",
+      "Yesterday Close": 4300.0,
+      "20 Day High": 4430.5,
+      "20 Day High Away %": 2.95,
+      "Target Met Yes": 2,
+      "Target Met No": 1,
+      "Pending": 0,
+      "Strike Rate": 66.67
+    },
+    {
+      "Stock Code": "POLYCAB",
+      "Yesterday Close": 7431.5,
+      "20 Day High": 7662.0,
+      "20 Day High Away %": 3.01,
       "Target Met Yes": 2,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 40.0
     },
     {
-      "Stock Code": "ICICIBANK",
-      "Yesterday Close": 1633.3,
-      "20 Day High": 1685.1,
-      "20 Day High Away %": 3.07,
-      "Target Met Yes": 2,
-      "Target Met No": 3,
+      "Stock Code": "HDFCAMC",
+      "Yesterday Close": 2701.0,
+      "20 Day High": 2785.4,
+      "20 Day High Away %": 3.03,
+      "Target Met Yes": 3,
+      "Target Met No": 4,
       "Pending": 0,
-      "Strike Rate": 40.0
+      "Strike Rate": 42.86
     },
     {
       "Stock Code": "ENRIN",
@@ -292,49 +292,59 @@
       "Strike Rate": 60.0
     },
     {
-      "Stock Code": "SOLARINDS",
-      "Yesterday Close": 20100.0,
-      "20 Day High": 20765.0,
-      "20 Day High Away %": 3.2,
-      "Target Met Yes": 3,
-      "Target Met No": 2,
-      "Pending": 1,
-      "Strike Rate": 60.0
-    },
-    {
-      "Stock Code": "BSE",
-      "Yesterday Close": 4038.0,
-      "20 Day High": 4175.0,
-      "20 Day High Away %": 3.28,
-      "Target Met Yes": 3,
-      "Target Met No": 1,
-      "Pending": 0,
-      "Strike Rate": 75.0
-    },
-    {
-      "Stock Code": "DIVISLAB",
-      "Yesterday Close": 12602.0,
-      "20 Day High": 13039.0,
-      "20 Day High Away %": 3.35,
-      "Target Met Yes": 3,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 60.0
-    },
-    {
-      "Stock Code": "POLYCAB",
-      "Yesterday Close": 7408.0,
-      "20 Day High": 7670.0,
-      "20 Day High Away %": 3.42,
+      "Stock Code": "GRASIM",
+      "Yesterday Close": 3137.1,
+      "20 Day High": 3239.0,
+      "20 Day High Away %": 3.15,
       "Target Met Yes": 2,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 40.0
     },
     {
-      "Stock Code": "TVSMOTOR",
-      "Yesterday Close": 4475.2,
-      "20 Day High": 4635.4,
+      "Stock Code": "BANKBARODA",
+      "Yesterday Close": 291.15,
+      "20 Day High": 300.75,
+      "20 Day High Away %": 3.19,
+      "Target Met Yes": 1,
+      "Target Met No": 3,
+      "Pending": 0,
+      "Strike Rate": 25.0
+    },
+    {
+      "Stock Code": "VBL",
+      "Yesterday Close": 433.0,
+      "20 Day High": 447.4,
+      "20 Day High Away %": 3.22,
+      "Target Met Yes": 1,
+      "Target Met No": 3,
+      "Pending": 0,
+      "Strike Rate": 25.0
+    },
+    {
+      "Stock Code": "MOTHERSON",
+      "Yesterday Close": 169.0,
+      "20 Day High": 174.98,
+      "20 Day High Away %": 3.42,
+      "Target Met Yes": 4,
+      "Target Met No": 1,
+      "Pending": 0,
+      "Strike Rate": 80.0
+    },
+    {
+      "Stock Code": "ABB",
+      "Yesterday Close": 7540.0,
+      "20 Day High": 7808.0,
+      "20 Day High Away %": 3.43,
+      "Target Met Yes": 3,
+      "Target Met No": 1,
+      "Pending": 0,
+      "Strike Rate": 75.0
+    },
+    {
+      "Stock Code": "AXISBANK",
+      "Yesterday Close": 1429.7,
+      "20 Day High": 1481.0,
       "20 Day High Away %": 3.46,
       "Target Met Yes": 3,
       "Target Met No": 2,
@@ -342,18 +352,8 @@
       "Strike Rate": 60.0
     },
     {
-      "Stock Code": "TECHM",
-      "Yesterday Close": 945.0,
-      "20 Day High": 978.9,
-      "20 Day High Away %": 3.46,
-      "Target Met Yes": 4,
-      "Target Met No": 1,
-      "Pending": 6,
-      "Strike Rate": 80.0
-    },
-    {
       "Stock Code": "JSWSTEEL",
-      "Yesterday Close": 1312.5,
+      "Yesterday Close": 1312.4,
       "20 Day High": 1360.6,
       "20 Day High Away %": 3.54,
       "Target Met Yes": 3,
@@ -362,14 +362,34 @@
       "Strike Rate": 75.0
     },
     {
-      "Stock Code": "HAL",
-      "Yesterday Close": 5485.0,
-      "20 Day High": 5696.0,
-      "20 Day High Away %": 3.7,
+      "Stock Code": "DMART",
+      "Yesterday Close": 3519.9,
+      "20 Day High": 3649.9,
+      "20 Day High Away %": 3.56,
+      "Target Met Yes": 1,
+      "Target Met No": 4,
+      "Pending": 8,
+      "Strike Rate": 20.0
+    },
+    {
+      "Stock Code": "HINDZINC",
+      "Yesterday Close": 537.8,
+      "20 Day High": 558.2,
+      "20 Day High Away %": 3.65,
       "Target Met Yes": 3,
+      "Target Met No": 0,
+      "Pending": 3,
+      "Strike Rate": 100.0
+    },
+    {
+      "Stock Code": "NESTLEIND",
+      "Yesterday Close": 1315.0,
+      "20 Day High": 1365.0,
+      "20 Day High Away %": 3.66,
+      "Target Met Yes": 2,
       "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 60.0
+      "Pending": 5,
+      "Strike Rate": 50.0
     },
     {
       "Stock Code": "KOTAKBANK",
@@ -382,40 +402,30 @@
       "Strike Rate": 60.0
     },
     {
-      "Stock Code": "MOTHERSON",
-      "Yesterday Close": 168.37,
-      "20 Day High": 174.98,
-      "20 Day High Away %": 3.78,
-      "Target Met Yes": 4,
+      "Stock Code": "SOLARINDS",
+      "Yesterday Close": 19985.0,
+      "20 Day High": 20765.0,
+      "20 Day High Away %": 3.76,
+      "Target Met Yes": 3,
+      "Target Met No": 2,
+      "Pending": 1,
+      "Strike Rate": 60.0
+    },
+    {
+      "Stock Code": "DRREDDY",
+      "Yesterday Close": 1395.1,
+      "20 Day High": 1452.3,
+      "20 Day High Away %": 3.94,
+      "Target Met Yes": 2,
       "Target Met No": 1,
       "Pending": 0,
-      "Strike Rate": 80.0
+      "Strike Rate": 66.67
     },
     {
-      "Stock Code": "COALINDIA",
-      "Yesterday Close": 382.2,
-      "20 Day High": 397.3,
-      "20 Day High Away %": 3.8,
-      "Target Met Yes": 2,
-      "Target Met No": 3,
-      "Pending": 0,
-      "Strike Rate": 40.0
-    },
-    {
-      "Stock Code": "HINDZINC",
-      "Yesterday Close": 536.6,
-      "20 Day High": 558.2,
-      "20 Day High Away %": 3.87,
-      "Target Met Yes": 3,
-      "Target Met No": 0,
-      "Pending": 3,
-      "Strike Rate": 100.0
-    },
-    {
-      "Stock Code": "TITAN",
-      "Yesterday Close": 4734.0,
-      "20 Day High": 4929.9,
-      "20 Day High Away %": 3.97,
+      "Stock Code": "TATACAP",
+      "Yesterday Close": 340.45,
+      "20 Day High": 354.85,
+      "20 Day High Away %": 4.06,
       "Target Met Yes": 4,
       "Target Met No": 1,
       "Pending": 0,
@@ -432,40 +442,50 @@
       "Strike Rate": 40.0
     },
     {
-      "Stock Code": "BANKBARODA",
-      "Yesterday Close": 287.2,
-      "20 Day High": 300.75,
-      "20 Day High Away %": 4.51,
+      "Stock Code": "POWERINDIA",
+      "Yesterday Close": 32020.0,
+      "20 Day High": 33600.0,
+      "20 Day High Away %": 4.7,
+      "Target Met Yes": 3,
+      "Target Met No": 1,
+      "Pending": 0,
+      "Strike Rate": 75.0
+    },
+    {
+      "Stock Code": "ONGC",
+      "Yesterday Close": 215.5,
+      "20 Day High": 226.2,
+      "20 Day High Away %": 4.73,
+      "Target Met Yes": 1,
+      "Target Met No": 4,
+      "Pending": 0,
+      "Strike Rate": 20.0
+    },
+    {
+      "Stock Code": "HAL",
+      "Yesterday Close": 5426.0,
+      "20 Day High": 5696.0,
+      "20 Day High Away %": 4.74,
+      "Target Met Yes": 3,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 60.0
+    },
+    {
+      "Stock Code": "TATAPOWER",
+      "Yesterday Close": 327.0,
+      "20 Day High": 343.35,
+      "20 Day High Away %": 4.76,
       "Target Met Yes": 1,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 25.0
     },
     {
-      "Stock Code": "ITC",
-      "Yesterday Close": 298.7,
-      "20 Day High": 313.05,
-      "20 Day High Away %": 4.58,
-      "Target Met Yes": 1,
-      "Target Met No": 4,
-      "Pending": 0,
-      "Strike Rate": 20.0
-    },
-    {
-      "Stock Code": "DMART",
-      "Yesterday Close": 3477.4,
-      "20 Day High": 3649.9,
-      "20 Day High Away %": 4.73,
-      "Target Met Yes": 1,
-      "Target Met No": 4,
-      "Pending": 8,
-      "Strike Rate": 20.0
-    },
-    {
-      "Stock Code": "TATACAP",
-      "Yesterday Close": 338.05,
-      "20 Day High": 354.85,
-      "20 Day High Away %": 4.73,
+      "Stock Code": "TITAN",
+      "Yesterday Close": 4694.6,
+      "20 Day High": 4929.9,
+      "20 Day High Away %": 4.77,
       "Target Met Yes": 4,
       "Target Met No": 1,
       "Pending": 0,
@@ -482,24 +502,14 @@
       "Strike Rate": 100.0
     },
     {
-      "Stock Code": "NTPC",
-      "Yesterday Close": 318.6,
-      "20 Day High": 335.35,
-      "20 Day High Away %": 4.99,
-      "Target Met Yes": 1,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 33.33
-    },
-    {
-      "Stock Code": "CGPOWER",
-      "Yesterday Close": 792.0,
-      "20 Day High": 834.4,
-      "20 Day High Away %": 5.08,
-      "Target Met Yes": 2,
+      "Stock Code": "TECHM",
+      "Yesterday Close": 931.5,
+      "20 Day High": 978.9,
+      "20 Day High Away %": 4.84,
+      "Target Met Yes": 4,
       "Target Met No": 1,
-      "Pending": 0,
-      "Strike Rate": 66.67
+      "Pending": 6,
+      "Strike Rate": 80.0
     },
     {
       "Stock Code": "MARUTI",
@@ -512,80 +522,60 @@
       "Strike Rate": 75.0
     },
     {
-      "Stock Code": "ONGC",
-      "Yesterday Close": 214.51,
-      "20 Day High": 226.2,
+      "Stock Code": "NTPC",
+      "Yesterday Close": 318.0,
+      "20 Day High": 335.35,
       "20 Day High Away %": 5.17,
       "Target Met Yes": 1,
-      "Target Met No": 4,
+      "Target Met No": 2,
       "Pending": 0,
-      "Strike Rate": 20.0
+      "Strike Rate": 33.33
     },
     {
-      "Stock Code": "SBILIFE",
-      "Yesterday Close": 1813.0,
-      "20 Day High": 1915.5,
-      "20 Day High Away %": 5.35,
-      "Target Met Yes": 1,
-      "Target Met No": 4,
+      "Stock Code": "BSE",
+      "Yesterday Close": 3953.0,
+      "20 Day High": 4175.0,
+      "20 Day High Away %": 5.32,
+      "Target Met Yes": 3,
+      "Target Met No": 1,
       "Pending": 0,
-      "Strike Rate": 20.0
+      "Strike Rate": 75.0
     },
     {
-      "Stock Code": "TATAPOWER",
-      "Yesterday Close": 325.05,
-      "20 Day High": 343.7,
-      "20 Day High Away %": 5.43,
+      "Stock Code": "BRITANNIA",
+      "Yesterday Close": 4935.0,
+      "20 Day High": 5213.4,
+      "20 Day High Away %": 5.34,
       "Target Met Yes": 1,
       "Target Met No": 3,
-      "Pending": 0,
+      "Pending": 4,
       "Strike Rate": 25.0
     },
     {
-      "Stock Code": "NESTLEIND",
-      "Yesterday Close": 1288.8,
-      "20 Day High": 1365.0,
-      "20 Day High Away %": 5.58,
+      "Stock Code": "POWERGRID",
+      "Yesterday Close": 267.05,
+      "20 Day High": 283.0,
+      "20 Day High Away %": 5.64,
       "Target Met Yes": 2,
-      "Target Met No": 2,
-      "Pending": 5,
-      "Strike Rate": 50.0
+      "Target Met No": 3,
+      "Pending": 0,
+      "Strike Rate": 40.0
     },
     {
-      "Stock Code": "DRREDDY",
-      "Yesterday Close": 1371.0,
-      "20 Day High": 1452.3,
-      "20 Day High Away %": 5.6,
-      "Target Met Yes": 2,
+      "Stock Code": "BAJAJ-AUTO",
+      "Yesterday Close": 10311.0,
+      "20 Day High": 10931.0,
+      "20 Day High Away %": 5.67,
+      "Target Met Yes": 3,
       "Target Met No": 1,
       "Pending": 0,
-      "Strike Rate": 66.67
+      "Strike Rate": 75.0
     },
     {
-      "Stock Code": "IOC",
-      "Yesterday Close": 142.94,
-      "20 Day High": 151.84,
-      "20 Day High Away %": 5.86,
-      "Target Met Yes": 2,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 50.0
-    },
-    {
-      "Stock Code": "GODREJCP",
-      "Yesterday Close": 906.5,
-      "20 Day High": 963.0,
-      "20 Day High Away %": 5.87,
-      "Target Met Yes": 3,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 60.0
-    },
-    {
-      "Stock Code": "BPCL",
-      "Yesterday Close": 297.05,
-      "20 Day High": 315.65,
-      "20 Day High Away %": 5.89,
+      "Stock Code": "SBILIFE",
+      "Yesterday Close": 1804.1,
+      "20 Day High": 1915.5,
+      "20 Day High Away %": 5.82,
       "Target Met Yes": 1,
       "Target Met No": 4,
       "Pending": 0,
@@ -603,173 +593,163 @@
     },
     {
       "Stock Code": "ADANIPORTS",
-      "Yesterday Close": 1837.2,
+      "Yesterday Close": 1832.2,
       "20 Day High": 1952.9,
-      "20 Day High Away %": 5.92,
+      "20 Day High Away %": 6.18,
       "Target Met Yes": 2,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 40.0
     },
     {
-      "Stock Code": "TMPV",
-      "Yesterday Close": 257.45,
-      "20 Day High": 273.8,
-      "20 Day High Away %": 5.97,
+      "Stock Code": "IOC",
+      "Yesterday Close": 142.42,
+      "20 Day High": 151.84,
+      "20 Day High Away %": 6.2,
       "Target Met Yes": 2,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 50.0
+    },
+    {
+      "Stock Code": "BHARTIARTL",
+      "Yesterday Close": 2038.0,
+      "20 Day High": 2172.9,
+      "20 Day High Away %": 6.21,
+      "Target Met Yes": 2,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 50.0
+    },
+    {
+      "Stock Code": "SIEMENS",
+      "Yesterday Close": 3807.0,
+      "20 Day High": 4064.4,
+      "20 Day High Away %": 6.33,
+      "Target Met Yes": 4,
+      "Target Met No": 1,
+      "Pending": 0,
+      "Strike Rate": 80.0
+    },
+    {
+      "Stock Code": "TVSMOTOR",
+      "Yesterday Close": 4340.0,
+      "20 Day High": 4635.4,
+      "20 Day High Away %": 6.37,
+      "Target Met Yes": 3,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 60.0
+    },
+    {
+      "Stock Code": "BPCL",
+      "Yesterday Close": 295.3,
+      "20 Day High": 315.65,
+      "20 Day High Away %": 6.45,
+      "Target Met Yes": 1,
       "Target Met No": 4,
       "Pending": 0,
-      "Strike Rate": 33.33
+      "Strike Rate": 20.0
     },
     {
       "Stock Code": "BAJFINANCE",
-      "Yesterday Close": 1079.2,
+      "Yesterday Close": 1072.6,
       "20 Day High": 1148.0,
-      "20 Day High Away %": 5.99,
+      "20 Day High Away %": 6.57,
       "Target Met Yes": 4,
       "Target Met No": 0,
       "Pending": 0,
       "Strike Rate": 100.0
     },
     {
-      "Stock Code": "LTM",
-      "Yesterday Close": 4324.8,
-      "20 Day High": 4603.5,
-      "20 Day High Away %": 6.05,
-      "Target Met Yes": 2,
-      "Target Met No": 1,
-      "Pending": 5,
-      "Strike Rate": 66.67
+      "Stock Code": "GODREJCP",
+      "Yesterday Close": 895.9,
+      "20 Day High": 963.0,
+      "20 Day High Away %": 6.97,
+      "Target Met Yes": 3,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 60.0
     },
     {
-      "Stock Code": "TCS",
-      "Yesterday Close": 2562.1,
-      "20 Day High": 2743.0,
-      "20 Day High Away %": 6.59,
+      "Stock Code": "TRENT",
+      "Yesterday Close": 3221.0,
+      "20 Day High": 3465.0,
+      "20 Day High Away %": 7.04,
       "Target Met Yes": 3,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 50.0
     },
     {
-      "Stock Code": "POWERGRID",
-      "Yesterday Close": 264.15,
-      "20 Day High": 283.0,
-      "20 Day High Away %": 6.66,
-      "Target Met Yes": 2,
-      "Target Met No": 3,
-      "Pending": 0,
-      "Strike Rate": 40.0
-    },
-    {
-      "Stock Code": "BRITANNIA",
-      "Yesterday Close": 4858.8,
-      "20 Day High": 5213.4,
-      "20 Day High Away %": 6.8,
-      "Target Met Yes": 1,
-      "Target Met No": 3,
-      "Pending": 4,
-      "Strike Rate": 25.0
-    },
-    {
-      "Stock Code": "VBL",
-      "Yesterday Close": 416.8,
-      "20 Day High": 447.4,
-      "20 Day High Away %": 6.84,
-      "Target Met Yes": 1,
-      "Target Met No": 3,
-      "Pending": 0,
-      "Strike Rate": 25.0
-    },
-    {
-      "Stock Code": "BHARTIARTL",
-      "Yesterday Close": 2020.8,
-      "20 Day High": 2172.9,
-      "20 Day High Away %": 7.0,
+      "Stock Code": "MUTHOOTFIN",
+      "Yesterday Close": 2464.4,
+      "20 Day High": 2655.7,
+      "20 Day High Away %": 7.2,
       "Target Met Yes": 2,
       "Target Met No": 2,
       "Pending": 0,
       "Strike Rate": 50.0
     },
     {
+      "Stock Code": "ULTRACEMCO",
+      "Yesterday Close": 12050.0,
+      "20 Day High": 12988.0,
+      "20 Day High Away %": 7.22,
+      "Target Met Yes": 2,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 50.0
+    },
+    {
+      "Stock Code": "TMPV",
+      "Yesterday Close": 254.0,
+      "20 Day High": 273.8,
+      "20 Day High Away %": 7.23,
+      "Target Met Yes": 2,
+      "Target Met No": 4,
+      "Pending": 0,
+      "Strike Rate": 33.33
+    },
+    {
       "Stock Code": "MAZDOCK",
-      "Yesterday Close": 1873.8,
+      "Yesterday Close": 1865.0,
       "20 Day High": 2017.4,
-      "20 Day High Away %": 7.12,
+      "20 Day High Away %": 7.55,
       "Target Met Yes": 2,
       "Target Met No": 2,
       "Pending": 6,
       "Strike Rate": 50.0
     },
     {
-      "Stock Code": "BAJAJHLDNG",
-      "Yesterday Close": 11972.0,
-      "20 Day High": 12899.0,
-      "20 Day High Away %": 7.19,
-      "Target Met Yes": 3,
-      "Target Met No": 3,
-      "Pending": 0,
-      "Strike Rate": 50.0
-    },
-    {
-      "Stock Code": "POWERINDIA",
-      "Yesterday Close": 31110.0,
-      "20 Day High": 33600.0,
-      "20 Day High Away %": 7.41,
-      "Target Met Yes": 3,
-      "Target Met No": 1,
-      "Pending": 0,
-      "Strike Rate": 75.0
-    },
-    {
-      "Stock Code": "VAML",
-      "Yesterday Close": 387.05,
-      "20 Day High": 418.2,
-      "20 Day High Away %": 7.45,
-      "Target Met Yes": 1,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 33.33
-    },
-    {
-      "Stock Code": "ULTRACEMCO",
-      "Yesterday Close": 11990.0,
-      "20 Day High": 12988.0,
-      "20 Day High Away %": 7.68,
-      "Target Met Yes": 2,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 50.0
-    },
-    {
-      "Stock Code": "PFC",
-      "Yesterday Close": 313.2,
-      "20 Day High": 339.35,
-      "20 Day High Away %": 7.71,
-      "Target Met Yes": 2,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 50.0
-    },
-    {
       "Stock Code": "GAIL",
-      "Yesterday Close": 187.26,
+      "Yesterday Close": 187.01,
       "20 Day High": 203.0,
-      "20 Day High Away %": 7.75,
+      "20 Day High Away %": 7.88,
       "Target Met Yes": 3,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 50.0
     },
     {
-      "Stock Code": "WIPRO",
-      "Yesterday Close": 188.67,
-      "20 Day High": 205.17,
-      "20 Day High Away %": 8.04,
-      "Target Met Yes": 2,
+      "Stock Code": "PNB",
+      "Yesterday Close": 143.86,
+      "20 Day High": 156.49,
+      "20 Day High Away %": 8.07,
+      "Target Met Yes": 3,
       "Target Met No": 3,
-      "Pending": 2,
-      "Strike Rate": 40.0
+      "Pending": 0,
+      "Strike Rate": 50.0
+    },
+    {
+      "Stock Code": "JIOFIN",
+      "Yesterday Close": 211.2,
+      "20 Day High": 230.0,
+      "20 Day High Away %": 8.17,
+      "Target Met Yes": 1,
+      "Target Met No": 3,
+      "Pending": 0,
+      "Strike Rate": 25.0
     },
     {
       "Stock Code": "CHOLAFIN",
@@ -782,24 +762,44 @@
       "Strike Rate": 50.0
     },
     {
-      "Stock Code": "JIOFIN",
-      "Yesterday Close": 210.55,
-      "20 Day High": 230.0,
-      "20 Day High Away %": 8.46,
-      "Target Met Yes": 1,
-      "Target Met No": 3,
-      "Pending": 0,
-      "Strike Rate": 25.0
-    },
-    {
-      "Stock Code": "PNB",
-      "Yesterday Close": 143.1,
-      "20 Day High": 156.49,
-      "20 Day High Away %": 8.56,
-      "Target Met Yes": 3,
-      "Target Met No": 3,
+      "Stock Code": "PFC",
+      "Yesterday Close": 311.3,
+      "20 Day High": 339.35,
+      "20 Day High Away %": 8.27,
+      "Target Met Yes": 2,
+      "Target Met No": 2,
       "Pending": 0,
       "Strike Rate": 50.0
+    },
+    {
+      "Stock Code": "SBIN",
+      "Yesterday Close": 1082.8,
+      "20 Day High": 1181.6,
+      "20 Day High Away %": 8.36,
+      "Target Met Yes": 2,
+      "Target Met No": 3,
+      "Pending": 0,
+      "Strike Rate": 40.0
+    },
+    {
+      "Stock Code": "WIPRO",
+      "Yesterday Close": 187.7,
+      "20 Day High": 205.17,
+      "20 Day High Away %": 8.51,
+      "Target Met Yes": 2,
+      "Target Met No": 3,
+      "Pending": 2,
+      "Strike Rate": 40.0
+    },
+    {
+      "Stock Code": "LTM",
+      "Yesterday Close": 4195.0,
+      "20 Day High": 4603.5,
+      "20 Day High Away %": 8.87,
+      "Target Met Yes": 2,
+      "Target Met No": 1,
+      "Pending": 5,
+      "Strike Rate": 66.67
     },
     {
       "Stock Code": "HCLTECH",
@@ -812,70 +812,40 @@
       "Strike Rate": 50.0
     },
     {
-      "Stock Code": "TRENT",
-      "Yesterday Close": 3155.3,
-      "20 Day High": 3465.0,
-      "20 Day High Away %": 8.94,
+      "Stock Code": "IDEA",
+      "Yesterday Close": 11.16,
+      "20 Day High": 12.26,
+      "20 Day High Away %": 8.97,
+      "Target Met Yes": 3,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 60.0
+    },
+    {
+      "Stock Code": "BAJAJHLDNG",
+      "Yesterday Close": 11736.0,
+      "20 Day High": 12899.0,
+      "20 Day High Away %": 9.02,
       "Target Met Yes": 3,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 50.0
     },
     {
-      "Stock Code": "SBIN",
-      "Yesterday Close": 1074.0,
-      "20 Day High": 1181.6,
-      "20 Day High Away %": 9.11,
-      "Target Met Yes": 2,
-      "Target Met No": 3,
-      "Pending": 0,
-      "Strike Rate": 40.0
-    },
-    {
-      "Stock Code": "IDEA",
-      "Yesterday Close": 11.21,
-      "20 Day High": 12.36,
-      "20 Day High Away %": 9.3,
-      "Target Met Yes": 3,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 60.0
-    },
-    {
       "Stock Code": "IRFC",
-      "Yesterday Close": 76.95,
+      "Yesterday Close": 77.4,
       "20 Day High": 85.09,
-      "20 Day High Away %": 9.57,
+      "20 Day High Away %": 9.04,
       "Target Met Yes": 3,
       "Target Met No": 2,
       "Pending": 0,
       "Strike Rate": 60.0
     },
     {
-      "Stock Code": "CANBK",
-      "Yesterday Close": 126.01,
-      "20 Day High": 140.3,
-      "20 Day High Away %": 10.19,
-      "Target Met Yes": 1,
-      "Target Met No": 5,
-      "Pending": 0,
-      "Strike Rate": 16.67
-    },
-    {
-      "Stock Code": "INFY",
-      "Yesterday Close": 1127.8,
-      "20 Day High": 1261.5,
-      "20 Day High Away %": 10.6,
-      "Target Met Yes": 2,
-      "Target Met No": 3,
-      "Pending": 0,
-      "Strike Rate": 40.0
-    },
-    {
-      "Stock Code": "TATASTEEL",
-      "Yesterday Close": 162.26,
-      "20 Day High": 181.49,
-      "20 Day High Away %": 10.6,
+      "Stock Code": "TCS",
+      "Yesterday Close": 2495.0,
+      "20 Day High": 2743.0,
+      "20 Day High Away %": 9.04,
       "Target Met Yes": 3,
       "Target Met No": 3,
       "Pending": 0,
@@ -883,79 +853,99 @@
     },
     {
       "Stock Code": "VEDL",
-      "Yesterday Close": 226.78,
-      "20 Day High": 253.75,
-      "20 Day High Away %": 10.63,
+      "Yesterday Close": 226.36,
+      "20 Day High": 248.88,
+      "20 Day High Away %": 9.05,
       "Target Met Yes": 2,
       "Target Met No": 1,
       "Pending": 0,
       "Strike Rate": 66.67
     },
     {
-      "Stock Code": "TMCV",
-      "Yesterday Close": 413.8,
-      "20 Day High": 464.0,
-      "20 Day High Away %": 10.82,
-      "Target Met Yes": 4,
-      "Target Met No": 1,
-      "Pending": 0,
-      "Strike Rate": 80.0
-    },
-    {
-      "Stock Code": "MUTHOOTFIN",
-      "Yesterday Close": 2494.9,
-      "20 Day High": 2800.0,
-      "20 Day High Away %": 10.9,
-      "Target Met Yes": 2,
-      "Target Met No": 2,
-      "Pending": 0,
-      "Strike Rate": 50.0
-    },
-    {
       "Stock Code": "UNIONBANK",
-      "Yesterday Close": 195.65,
+      "Yesterday Close": 198.94,
       "20 Day High": 219.72,
-      "20 Day High Away %": 10.95,
+      "20 Day High Away %": 9.46,
       "Target Met Yes": 3,
       "Target Met No": 2,
       "Pending": 0,
       "Strike Rate": 60.0
     },
     {
-      "Stock Code": "ADANIPOWER",
-      "Yesterday Close": 191.58,
-      "20 Day High": 216.16,
-      "20 Day High Away %": 11.37,
-      "Target Met Yes": 2,
-      "Target Met No": 2,
+      "Stock Code": "TMCV",
+      "Yesterday Close": 419.65,
+      "20 Day High": 464.0,
+      "20 Day High Away %": 9.56,
+      "Target Met Yes": 4,
+      "Target Met No": 1,
+      "Pending": 0,
+      "Strike Rate": 80.0
+    },
+    {
+      "Stock Code": "CANBK",
+      "Yesterday Close": 125.4,
+      "20 Day High": 140.3,
+      "20 Day High Away %": 10.62,
+      "Target Met Yes": 1,
+      "Target Met No": 5,
+      "Pending": 0,
+      "Strike Rate": 16.67
+    },
+    {
+      "Stock Code": "TATASTEEL",
+      "Yesterday Close": 162.11,
+      "20 Day High": 181.49,
+      "20 Day High Away %": 10.68,
+      "Target Met Yes": 3,
+      "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 50.0
     },
     {
       "Stock Code": "RELIANCE",
-      "Yesterday Close": 1240.0,
+      "Yesterday Close": 1244.0,
       "20 Day High": 1401.7,
-      "20 Day High Away %": 11.54,
+      "20 Day High Away %": 11.25,
       "Target Met Yes": 1,
       "Target Met No": 3,
       "Pending": 0,
       "Strike Rate": 25.0
     },
     {
-      "Stock Code": "ADANIENSOL",
-      "Yesterday Close": 1340.4,
-      "20 Day High": 1524.5,
-      "20 Day High Away %": 12.08,
+      "Stock Code": "ADANIPOWER",
+      "Yesterday Close": 191.52,
+      "20 Day High": 216.16,
+      "20 Day High Away %": 11.4,
       "Target Met Yes": 2,
       "Target Met No": 2,
       "Pending": 0,
       "Strike Rate": 50.0
     },
     {
-      "Stock Code": "HYUNDAI",
-      "Yesterday Close": 1968.2,
-      "20 Day High": 2247.7,
-      "20 Day High Away %": 12.43,
+      "Stock Code": "VAML",
+      "Yesterday Close": 365.0,
+      "20 Day High": 418.2,
+      "20 Day High Away %": 12.72,
+      "Target Met Yes": 1,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 33.33
+    },
+    {
+      "Stock Code": "ADANIENSOL",
+      "Yesterday Close": 1327.1,
+      "20 Day High": 1524.5,
+      "20 Day High Away %": 12.95,
+      "Target Met Yes": 2,
+      "Target Met No": 2,
+      "Pending": 0,
+      "Strike Rate": 50.0
+    },
+    {
+      "Stock Code": "INFY",
+      "Yesterday Close": 1095.2,
+      "20 Day High": 1261.5,
+      "20 Day High Away %": 13.18,
       "Target Met Yes": 2,
       "Target Met No": 3,
       "Pending": 0,
@@ -963,9 +953,9 @@
     },
     {
       "Stock Code": "ADANIENT",
-      "Yesterday Close": 2423.9,
+      "Yesterday Close": 2401.7,
       "20 Day High": 2777.0,
-      "20 Day High Away %": 12.72,
+      "20 Day High Away %": 13.51,
       "Target Met Yes": 1,
       "Target Met No": 3,
       "Pending": 0,
@@ -973,9 +963,9 @@
     },
     {
       "Stock Code": "AMBUJACEM",
-      "Yesterday Close": 351.0,
+      "Yesterday Close": 344.85,
       "20 Day High": 405.0,
-      "20 Day High Away %": 13.33,
+      "20 Day High Away %": 14.85,
       "Target Met Yes": 1,
       "Target Met No": 4,
       "Pending": 0,
@@ -983,19 +973,29 @@
     },
     {
       "Stock Code": "SHRIRAMFIN",
-      "Yesterday Close": 887.9,
+      "Yesterday Close": 871.6,
       "20 Day High": 1024.8,
-      "20 Day High Away %": 13.36,
+      "20 Day High Away %": 14.95,
       "Target Met Yes": 4,
       "Target Met No": 2,
       "Pending": 0,
       "Strike Rate": 66.67
     },
     {
+      "Stock Code": "HYUNDAI",
+      "Yesterday Close": 1900.0,
+      "20 Day High": 2247.7,
+      "20 Day High Away %": 15.47,
+      "Target Met Yes": 2,
+      "Target Met No": 3,
+      "Pending": 0,
+      "Strike Rate": 40.0
+    },
+    {
       "Stock Code": "ADANIGREEN",
-      "Yesterday Close": 1131.5,
+      "Yesterday Close": 1112.8,
       "20 Day High": 1455.3,
-      "20 Day High Away %": 22.25,
+      "20 Day High Away %": 23.53,
       "Target Met Yes": 2,
       "Target Met No": 2,
       "Pending": 0,
